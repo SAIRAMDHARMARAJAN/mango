@@ -31,7 +31,14 @@ Click it, or press **Control + Option + P** (Command + Option + P also works). H
 - **Microphone and Speech Recognition** let Mango hear you.
 - **Accessibility** lets it click and type for you. You can leave any of these off.
 - What Mango remembers stays on your Mac.
+- Once a day Mango asks GitHub whether a new version is ready. It sends nothing about you.
 - The optional chat brain uses your own free Groq key. When it is on, sentences Mango doesn't understand are sent to Groq with your recent chat lines and the names of your apps.
+
+## Updates
+
+From version 1.2, Mango tells you when a new version is ready and gives you a Download button. You can also say "check for updates".
+
+To update: quit Mango (**Pet > Quit pet**), open the new `Mango.zip`, replace **Desktop Pet** in Applications, and choose **Open Anyway** again. Then say "permissions" and turn them back on. Mango keeps its memory and name, and you don't need the passcode again.
 
 ## Rights
 
