@@ -22,15 +22,31 @@ Click it, or press **Control + Option + P** (Command + Option + P also works). H
 - "tidy my downloads"
 - "tell Amma I will be late" (WhatsApp, and it always asks before sending)
 - "focus for 25 minutes"
-- "spin", "sit", "play with butterflies", "go off screen"
+- "play fetch", "dance", "spin", "sit", "play with butterflies", "go off screen"
+- "dress up" to choose its clothes, and earn more as it grows
+- "what is the weather in Chennai"
+- Copy some text, then say "explain this", "fix the grammar", "reply to this" or "translate this to Tamil" (needs a free Groq key)
 - "change your name"
 - "help" shows everything else
+
+## Visit a friend
+
+Your pets can visit each other, and carry a short note.
+
+1. Say "connect with a friend" and make a code. Send it only to that friend.
+2. Your friend says "connect with a friend" in their Mango and types the code.
+3. Say "visit Ravi and say all the best". Mango asks you before it goes.
+
+If your friend's Mac is off, the note waits for up to 12 hours. Say "stop visits" to have no visitors. Both of you need version 1.4 or newer.
 
 ## Permissions and privacy
 
 - **Microphone and Speech Recognition** let Mango hear you.
 - **Accessibility** lets it click and type for you. You can leave any of these off.
 - What Mango remembers stays on your Mac.
+- Copied text is read only when you ask Mango to work on it, and then goes to Groq. Text that looks like a password is not sent.
+- If you ask for the weather, the name of your city goes to Open-Meteo.com.
+- Visits travel through ntfy.sh. The note, your name and your pet's look are encrypted first, so only your friend's Mango can read them.
 - Once a day Mango asks GitHub whether a new version is ready. It sends nothing about you.
 - The optional chat brain uses your own free Groq key. When it is on, sentences Mango doesn't understand are sent to Groq with your recent chat lines and the names of your apps.
 
