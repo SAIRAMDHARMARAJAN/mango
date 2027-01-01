@@ -24,7 +24,7 @@ Click it, or press **Control + Option + P** (Command + Option + P also works). H
 - "tell Amma I will be late" (WhatsApp, and it always asks before sending)
 - "focus for 25 minutes"
 - "play fetch", "dance", "spin", "sit", "play with butterflies", "go off screen"
-- "dress up" to choose its clothes, and earn more as it grows
+- "dress up" to choose its clothes, and earn more as it grows. Some come only for a few days, such as Pongal, Valentine week, Holi, Onam and Christmas
 - "what is the weather in Chennai"
 - Copy some text, then say "explain this", "fix the grammar", "reply to this" or "translate this to Tamil" (needs a free Groq key)
 - "change your name"
@@ -51,6 +51,12 @@ If your friend's Mac is off, the note waits for up to 12 hours. Say "stop visits
 - Mango asks GitHub whether a new version is ready, and checks a list of passes there to see if yours is still active. It sends nothing about you, and the list has no names or passcodes in it.
 - The optional chat brain uses your own free Groq key. When it is on, sentences Mango doesn't understand are sent to Groq with your recent chat lines and the names of your apps.
 
+## Hide, close and start
+
+- **Pet > Quit pet** hides Mango. Control + Option + P, Command + Option + P, or opening the app brings it back.
+- **Pet > Close completely** stops it.
+- Mango starts when your Mac turns on. Turn that off with **Pet > Start when the Mac turns on**.
+
 ## Your pass
 
 Say "my pass" to see when it ends. Mango reminds you during the last two weeks. After you renew, it carries on with the same passcode.
@@ -61,7 +67,7 @@ Mango needs the internet at least once every 14 days to check your pass.
 
 From version 1.5, Mango updates itself when you take a break. Keep it in your Applications folder for this. You can also say "check for updates".
 
-**Coming from an older version?** Install 1.5 by hand once: quit Mango (**Pet > Quit pet**), open the new `Mango.zip`, replace **Desktop Pet** in Applications, and choose **Open Anyway** again. You need a new passcode, and you turn the permissions on once more. Mango keeps its memory and name.
+**Coming from an older version?** Install the newest version by hand once: close Mango (**Pet > Quit pet**), open the new `Mango.zip`, replace **Desktop Pet** in Applications, and choose **Open Anyway** again. You need a new passcode, and you turn the permissions on once more. Mango keeps its memory and name.
 
 ## Rights
 
