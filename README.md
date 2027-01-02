@@ -49,6 +49,17 @@ Drop a PDF, Word, PowerPoint or text file on Mango and choose **Ask about it** (
 - "every weekday at 9, open Safari and show my day" makes a routine. "my routines" changes, pauses or deletes it
 - During a call, or after you say "I am in a meeting", Mango stays quiet: reminders and messages wait. Afterwards it asks what was decided, keeps the notes, and sets reminders for the days you mention. Say "stop call help" to end that
 
+## Free up space
+
+- "free up space" shows how full your Mac is and finds leftovers that apps make again by themselves, such as saved web pages and old installers. Mango clears them only after you say yes (version 2.2 or newer)
+- "show my big files" lists your biggest files and shows them in Finder. Mango never deletes your own files here
+- When the disk is nearly full, Mango tells you, at most once a week. Say "stop storage tips" to end that
+
+## When the Mac is hot
+
+- "my mac is hot" or "my mac is slow" shows which apps keep it busy. Mango offers to close them, and asks first (version 2.2 or newer)
+- When macOS says the Mac is hot, Mango tells you and moves less itself. Say "stop heat tips" to end the messages
+
 ## Mail
 
 Mango can help with your mail through Apple's Mail app (version 2.0 or newer). It works with Gmail, Yahoo, Outlook and iCloud.
