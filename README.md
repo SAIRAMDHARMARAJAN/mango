@@ -44,6 +44,12 @@ Drag a file from Finder onto Mango. It can make pictures and PDFs smaller, chang
 
 Drop a PDF, Word, PowerPoint or text file on Mango and choose **Ask about it** (version 2.1 or newer). Ask anything, or tap "Short summary", "10 questions" or "Key terms". This needs a free Groq key.
 
+## Help with your screen
+
+Say "help me with this screen" or "what does this error mean" (version 2.3 or newer, on macOS 14 or newer). Mango takes one picture of the window you are using and shows it to you. Long numbers and lines that look like a password are covered in black. The picture goes to Groq only when you press a button or type a question.
+
+This needs a free Groq key and the Screen Recording permission. After you turn the permission on, Mango starts again once.
+
 ## Routines and meetings
 
 - "every weekday at 9, open Safari and show my day" makes a routine. "my routines" changes, pauses or deletes it
@@ -98,7 +104,9 @@ You can also say "share my birthday with my friends". Then their pets can visit 
 
 - **Microphone and Speech Recognition** let Mango hear you.
 - **Accessibility** lets it click and type for you. You can leave any of these off.
+- **Screen Recording** lets it take one picture of a window when you ask for help with your screen. It never records, and it doesn't keep the picture as a file.
 - What Mango remembers stays on your Mac.
+- A picture of your screen goes to Groq only after you have seen it. Mango covers what looks private, but it can miss something, so check the picture first. It never looks at password apps or System Settings.
 - Copied text is read only when you ask Mango to work on it, and then goes to Groq. Text that looks like a password is not sent.
 - "What did I copy earlier?" works only after you say yes. Mango then keeps the last 30 texts you copy until it closes. It never saves or sends them, and it skips what looks like a password or a code.
 - Mango notices that you are typing and how loud the sound is, so it can keep you company. It never sees which keys you press.
